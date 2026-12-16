@@ -248,7 +248,7 @@ Use `termux-x11-preference "fullscreen"="false" "showAdditionalKbd"="true"` to d
 In the case if there is `Store preferences for secondary displays separately` preference active `termux-x11-preference` will use/modify preferences of display where Termux:X11 activity is currently opened.
 
 ## Using with 3rd party apps
-It is possible to use Termux:X11 with 3rd party apps.
+It is possible to use Termux:X11 with 3rd party- ls . v14.1.0 apps.
 Check how `shell-loader/src/main/java/com/termux/x11/Loader.java` works.
 
 # License
